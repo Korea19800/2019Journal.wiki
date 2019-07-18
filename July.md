@@ -75,7 +75,8 @@ public class HelloWorld {
 		System.out.println(b[0]+c[1]);
 		int z= b[3]; // z라는 변수에 배열의 값 꺼낼수도 있음.
 		
-
+* 1. Array에 for문을 이용해 값을 채워넣을 수 있음. 
+>  ex> Q: int []a= new int [100] 인 array a에 1-100까지 넣을려면?
 
 
 ...
