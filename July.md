@@ -36,5 +36,5 @@ public class HelloWorld {
 ## Variable, Constant, Literal
 * 1. Variable: data를 save해 놓는 한 공간. 어떤 값을 = 을 통해 불러오느냐에 따라 int num같은 변수의 값이 '변하므로' 변수라고 부름
 * 2. Constant: data를 save해 놓는 한 공간. 단, 어떤 값을 1번 저장하면 이후 바꿀 수 없음. Variable이 '='의 의미라면 Constant는 '==' 의 의미
-* 3. Literal:
+* 3. Literal: 그 자체로 값을 의미 ex> int a=5; 에선 5가 literal, char c='A'; 에선 A가 literal
 
