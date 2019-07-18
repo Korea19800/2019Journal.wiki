@@ -1,7 +1,7 @@
 ## My July Journal 
 
 
-## Markdown grammar 제목
+## Markdown grammar>> 제목
 여기는 본문 
 
 * 리스트1
@@ -33,5 +33,8 @@ public class HelloWorld {
 * 4. 한개의 repositary엔 1개의 project밖에 못 저장하는 듯. 
   >Hello World project 업로드한 후 Beginner파일 올리려하니 두개중 1개가 삭제되고 올라감
 
-
+## Variable, Constant, Literal
+* 1. Variable: data를 save해 놓는 한 공간. 어떤 값을 = 을 통해 불러오느냐에 따라 int num같은 변수의 값이 '변하므로' 변수라고 부름
+* 2. Constant: data를 save해 놓는 한 공간. 단, 어떤 값을 1번 저장하면 이후 바꿀 수 없음. Variable이 '='의 의미라면 Constant는 '==' 의 의미
+* 3. Literal:
 
