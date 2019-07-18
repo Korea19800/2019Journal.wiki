@@ -56,7 +56,24 @@ public class HelloWorld {
 * 1. for문 과 while문의 차이점 : while문은 초기형태>> 프로그래머들은 더 간단한 문장 고민> 
 원래 while은 int i ,i범위, i++ 부분을 3줄씩이나 차지>>for 문은 for(int i=1;i<=9;i++) >> 3줄짜리를 1줄로 만들어줌! 
 
+## Array 기초
+...
+
+int[] result= new int[9];
+		int[] a= new int[100]; 
+		//0.array쓰는 이유: 1000개의 값을 저장하기 위해선 1000개의 변수 필요.>이렇게 여러개 값을 저장해주기 위해선 배열을 사용 
+		//1.array의 type정하기 2.[]사용 3. new 꼭 써주기 4.array의 크기 써주기
+		
+		a[0]=50; //array a의 1번째에 50이라는 값을 넣겠다.
+		a[10]=100;
+		
+		int[] b=new int[] {1,4,6,8};int[] c= {1,2,5,7}; // b나 c 둘의 형태 둘다 상관x
+		System.out.println(b[2]);
+		System.out.println(b[0]+c[1]);
+		int z= b[3]; // z라는 변수에 배열의 값 꺼낼수도 있음.
+		
 
 
 
+...
 
