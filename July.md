@@ -40,7 +40,8 @@ public class HelloWorld {
 
 ## 반복문 이용한 구구단
 ...
-int i=1;
+
+                int i=1;
 		while(i<10) {
 			System.out.println(6*i);
 			i++;
