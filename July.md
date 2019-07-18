@@ -59,7 +59,10 @@ public class HelloWorld {
 ## Array 기초
 ...
 
-int[] result= new int[9];
+                
+
+
+                int[] result= new int[9];
 		int[] a= new int[100]; 
 		//0.array쓰는 이유: 1000개의 값을 저장하기 위해선 1000개의 변수 필요.>이렇게 여러개 값을 저장해주기 위해선 배열을 사용 
 		//1.array의 type정하기 2.[]사용 3. new 꼭 써주기 4.array의 크기 써주기
