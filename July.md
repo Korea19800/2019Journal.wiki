@@ -38,3 +38,24 @@ public class HelloWorld {
 * 2. Constant: data를 save해 놓는 한 공간. 단, 어떤 값을 1번 저장하면 이후 바꿀 수 없음. Variable이 '='의 의미라면 Constant는 '==' 의 의미
 * 3. Literal: 그 자체로 값을 의미 ex> int a=5; 에선 5가 literal, char c='A'; 에선 A가 literal
 
+## 반복문 이용한 구구단
+...
+int i=1;
+		while(i<10) {
+			System.out.println(6*i);
+			i++;
+		}
+		
+		System.out.println();
+		for(int a=1; a<=9; a++) {
+			System.out.println(7*a);
+		}
+...
+
+* 1. for문 과 while문의 차이점 : while문은 초기형태>> 프로그래머들은 더 간단한 문장 고민> 
+원래 while은 int i ,i범위, i++ 부분을 3줄씩이나 차지>>for 문은 for(int i=1;i<=9;i++) >> 3줄짜리를 1줄로 만들어줌! 
+
+
+
+
+
