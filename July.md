@@ -1,0 +1,37 @@
+## My July Journal 
+
+
+## Markdown grammar 제목
+여기는 본문 
+
+* 리스트1
+* 리스트2
+
+>여기는 인용문입니다
+
+...
+public class HelloWorld {
+
+	public static void main(String[]args) {
+
+		
+		System.out.println("HelloWorld!");
+		System.out.print("BYE SUNGHYUN");
+		System.out.print("  KangJin!!");
+		// Learn Speedy!! There is Not Enough Time!!
+		
+	}
+			 
+...
+
+## Github upload하는 법
+
+* 0. team -> share project들가서 repository 만들기
+* 1. commit :  commit으로 eclipse에 save
+* 2. push   :  push로 github에 전송
+* 3. modification : git staging에서 변경된거 저장하기!
+* 4. 한개의 repositary엔 1개의 project밖에 못 저장하는 듯. 
+  >Hello World project 업로드한 후 Beginner파일 올리려하니 두개중 1개가 삭제되고 올라감
+
+
+
