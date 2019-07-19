@@ -55,7 +55,7 @@ public class HelloWorld {
 
 * 1. for문 과 while문의 차이점 : while문은 초기형태>> 프로그래머들은 더 간단한 문장 고민> 
 원래 while은 int i ,i범위, i++ 부분을 3줄씩이나 차지>>for 문은 for(int i=1;i<=9;i++) >> 3줄짜리를 1줄로 만들어줌! 
-
+ 
 ## Array 기초
 ...
 
@@ -77,7 +77,8 @@ public class HelloWorld {
 		
 * 1. Array에 for문을 이용해 값을 채워넣을 수 있음. 
 >  ex> Q: int []a= new int [100] 인 array a에 1-100까지 넣을려면?
-
+* 2. 마찬가지로 for를 통해 array의 값을 꺼낼 수 있음!! 
+* 3. **For과 Array는 형제!!**
 
 ...
 
