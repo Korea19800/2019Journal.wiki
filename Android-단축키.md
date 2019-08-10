@@ -4,3 +4,4 @@
 * 2.한 줄, 또는 한 문단 복사: ctrl+d
 * 3.앞으로 가기: ctrl+shift+z
 * 4.Indent: ctrl+alt+l ('l'이 온이유는 line을 indent해라 때문)
+* 5.Import: alt + enter
